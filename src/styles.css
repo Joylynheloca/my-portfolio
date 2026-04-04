@@ -1,3 +1,43 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import 'tailwindcss';
+
+html, body {
+  background: transparent;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+.global-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #000000 url('https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHYzcnBiMHg2Y3AybmNtM2cwZHNvdjF3cTBkaWc3b2M0NDZjbTNvaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xTiTnxpQ3ghPiB2Hp6/giphy.gif') no-repeat center center;
+  background-size: cover;
+  z-index: -100;
+  filter: brightness(0.4);
+}
+
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  padding: 40px 0;
+}
+
+#home {
+  background-color: transparent !important;
+  backdrop-filter: none !important;
+}
